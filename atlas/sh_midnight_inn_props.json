@@ -1,0 +1,224 @@
+{
+  "image": "sh_midnight_inn_props.png",
+  "size": [
+    1024,
+    490
+  ],
+  "extrusion": 2,
+  "frameFormat": [
+    "x",
+    "y",
+    "width",
+    "height"
+  ],
+  "frames": [
+    {
+      "id": "barrel",
+      "frame": [
+        10,
+        10,
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "bone_dice_cup",
+      "frame": [
+        116,
+        10,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    },
+    {
+      "id": "brass_candelabrum",
+      "frame": [
+        276,
+        10,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    },
+    {
+      "id": "chest_closed",
+      "frame": [
+        436,
+        10,
+        88,
+        66
+      ],
+      "anchor": [
+        44,
+        33
+      ]
+    },
+    {
+      "id": "chest_open",
+      "frame": [
+        534,
+        10,
+        88,
+        66
+      ],
+      "anchor": [
+        44,
+        33
+      ]
+    },
+    {
+      "id": "crate",
+      "frame": [
+        632,
+        10,
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "crossroads_sign",
+      "frame": [
+        738,
+        10,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    },
+    {
+      "id": "lantern",
+      "frame": [
+        898,
+        10,
+        56,
+        56
+      ],
+      "anchor": [
+        28,
+        28
+      ]
+    },
+    {
+      "id": "lantern_unlit",
+      "frame": [
+        10,
+        170,
+        56,
+        56
+      ],
+      "anchor": [
+        28,
+        28
+      ]
+    },
+    {
+      "id": "mooring_bitts",
+      "frame": [
+        76,
+        170,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    },
+    {
+      "id": "muddy_bootprints",
+      "frame": [
+        236,
+        170,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    },
+    {
+      "id": "rolled_bedroll",
+      "frame": [
+        396,
+        170,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    },
+    {
+      "id": "round_table_set",
+      "frame": [
+        556,
+        170,
+        144,
+        144
+      ],
+      "anchor": [
+        72,
+        72
+      ]
+    },
+    {
+      "id": "sealed_dispatch",
+      "frame": [
+        710,
+        170,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    },
+    {
+      "id": "stool",
+      "frame": [
+        870,
+        170,
+        56,
+        56
+      ],
+      "anchor": [
+        28,
+        28
+      ]
+    },
+    {
+      "id": "woodcutters_block",
+      "frame": [
+        10,
+        330,
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ]
+    }
+  ]
+}

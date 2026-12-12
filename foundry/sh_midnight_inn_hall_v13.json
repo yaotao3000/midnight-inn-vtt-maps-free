@@ -1,0 +1,180 @@
+{
+  "name": "The Midnight Inn",
+  "width": 2000,
+  "height": 1400,
+  "padding": 0,
+  "background": {
+    "src": "small-hours/midnight-inn/sh_midnight_inn_hall_gridless.png"
+  },
+  "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "color": "#271f21",
+    "alpha": 0.3
+  },
+  "tokenVision": false,
+  "walls": [
+    {
+      "_id": "ShInnWall0000001",
+      "c": [
+        200,
+        200,
+        1800,
+        200
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000002",
+      "c": [
+        200,
+        200,
+        200,
+        1200
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000003",
+      "c": [
+        1800,
+        200,
+        1800,
+        1200
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000004",
+      "c": [
+        200,
+        1200,
+        1100,
+        1200
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000005",
+      "c": [
+        1200,
+        1200,
+        1800,
+        1200
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000006",
+      "c": [
+        800,
+        200,
+        800,
+        500
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000007",
+      "c": [
+        800,
+        600,
+        800,
+        800
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000008",
+      "c": [
+        200,
+        800,
+        800,
+        800
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 0,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000009",
+      "c": [
+        800,
+        500,
+        800,
+        600
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0
+    },
+    {
+      "_id": "ShInnWall0000010",
+      "c": [
+        1100,
+        1200,
+        1200,
+        1200
+      ],
+      "move": 20,
+      "sight": 20,
+      "light": 20,
+      "sound": 20,
+      "dir": 0,
+      "door": 1,
+      "ds": 0
+    }
+  ]
+}

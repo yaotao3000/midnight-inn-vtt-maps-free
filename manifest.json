@@ -1,0 +1,432 @@
+{
+  "title": "The Midnight Inn",
+  "version": "2.0.0",
+  "edition": "free-starter",
+  "dimensions": [
+    2000,
+    1400
+  ],
+  "grid": {
+    "columns": 20,
+    "rows": 14,
+    "cellPixels": 100,
+    "distance": 5,
+    "units": "ft",
+    "origin": [
+      0,
+      0
+    ]
+  },
+  "scenes": [
+    {
+      "id": "inn_hall",
+      "title": "The Midnight Inn",
+      "description": "Common hall, service counter, kitchen and road entrance.",
+      "maps": {
+        "grid": "maps/sh_midnight_inn_hall_grid.png",
+        "gridless": "maps/sh_midnight_inn_hall_gridless.png"
+      },
+      "foundry": "foundry/sh_midnight_inn_hall_v13.json"
+    },
+    {
+      "id": "covered_porch",
+      "title": "Covered Porch",
+      "description": "A covered overflow room with a broad approach and outdoor seating.",
+      "maps": {
+        "grid": "maps/sh_midnight_covered_porch_grid.png",
+        "gridless": "maps/sh_midnight_covered_porch_gridless.png"
+      },
+      "foundry": "foundry/sh_midnight_covered_porch_v13.json"
+    }
+  ],
+  "props": [
+    {
+      "id": "barrel",
+      "file": "props/sh_midnight_inn_barrel.png",
+      "size": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "frame": [
+        10,
+        10,
+        96,
+        96
+      ]
+    },
+    {
+      "id": "bone_dice_cup",
+      "file": "props/sh_midnight_inn_bone_dice_cup.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        116,
+        10,
+        150,
+        150
+      ]
+    },
+    {
+      "id": "brass_candelabrum",
+      "file": "props/sh_midnight_inn_brass_candelabrum.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        276,
+        10,
+        150,
+        150
+      ]
+    },
+    {
+      "id": "chest_closed",
+      "file": "props/sh_midnight_inn_chest_closed.png",
+      "size": [
+        88,
+        66
+      ],
+      "anchor": [
+        44,
+        33
+      ],
+      "frame": [
+        436,
+        10,
+        88,
+        66
+      ]
+    },
+    {
+      "id": "chest_open",
+      "file": "props/sh_midnight_inn_chest_open.png",
+      "size": [
+        88,
+        66
+      ],
+      "anchor": [
+        44,
+        33
+      ],
+      "frame": [
+        534,
+        10,
+        88,
+        66
+      ]
+    },
+    {
+      "id": "crate",
+      "file": "props/sh_midnight_inn_crate.png",
+      "size": [
+        96,
+        96
+      ],
+      "anchor": [
+        48,
+        48
+      ],
+      "frame": [
+        632,
+        10,
+        96,
+        96
+      ]
+    },
+    {
+      "id": "crossroads_sign",
+      "file": "props/sh_midnight_inn_crossroads_sign.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        738,
+        10,
+        150,
+        150
+      ]
+    },
+    {
+      "id": "lantern",
+      "file": "props/sh_midnight_inn_lantern.png",
+      "size": [
+        56,
+        56
+      ],
+      "anchor": [
+        28,
+        28
+      ],
+      "frame": [
+        898,
+        10,
+        56,
+        56
+      ]
+    },
+    {
+      "id": "lantern_unlit",
+      "file": "props/sh_midnight_inn_lantern_unlit.png",
+      "size": [
+        56,
+        56
+      ],
+      "anchor": [
+        28,
+        28
+      ],
+      "frame": [
+        10,
+        170,
+        56,
+        56
+      ]
+    },
+    {
+      "id": "mooring_bitts",
+      "file": "props/sh_midnight_inn_mooring_bitts.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        76,
+        170,
+        150,
+        150
+      ]
+    },
+    {
+      "id": "muddy_bootprints",
+      "file": "props/sh_midnight_inn_muddy_bootprints.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        236,
+        170,
+        150,
+        150
+      ]
+    },
+    {
+      "id": "rolled_bedroll",
+      "file": "props/sh_midnight_inn_rolled_bedroll.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        396,
+        170,
+        150,
+        150
+      ]
+    },
+    {
+      "id": "round_table_set",
+      "file": "props/sh_midnight_inn_round_table_set.png",
+      "size": [
+        144,
+        144
+      ],
+      "anchor": [
+        72,
+        72
+      ],
+      "frame": [
+        556,
+        170,
+        144,
+        144
+      ]
+    },
+    {
+      "id": "sealed_dispatch",
+      "file": "props/sh_midnight_inn_sealed_dispatch.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        710,
+        170,
+        150,
+        150
+      ]
+    },
+    {
+      "id": "stool",
+      "file": "props/sh_midnight_inn_stool.png",
+      "size": [
+        56,
+        56
+      ],
+      "anchor": [
+        28,
+        28
+      ],
+      "frame": [
+        870,
+        170,
+        56,
+        56
+      ]
+    },
+    {
+      "id": "woodcutters_block",
+      "file": "props/sh_midnight_inn_woodcutters_block.png",
+      "size": [
+        150,
+        150
+      ],
+      "anchor": [
+        75,
+        75
+      ],
+      "frame": [
+        10,
+        330,
+        150,
+        150
+      ]
+    }
+  ],
+  "states": {
+    "chest": [
+      "chest_closed",
+      "chest_open"
+    ],
+    "lantern": [
+      "lantern",
+      "lantern_unlit"
+    ]
+  },
+  "recommendedFilter": "linear",
+  "atlas": {
+    "image": "atlas/sh_midnight_inn_props.png",
+    "coordinates": "atlas/sh_midnight_inn_props.json"
+  },
+  "preview": "preview/index.html",
+  "adventure": {
+    "title": "A Knock at the Porch",
+    "translations": [
+      {
+        "language": "en",
+        "title": "A Knock at the Porch",
+        "gm": "adventure/index.html",
+        "cards": "adventure/players.html"
+      },
+      {
+        "language": "es",
+        "title": "Un golpe en el porche",
+        "gm": "adventure/index-es.html",
+        "cards": "adventure/players-es.html"
+      },
+      {
+        "language": "ja",
+        "title": "ポーチを叩く音",
+        "gm": "adventure/index-ja.html",
+        "cards": "adventure/players-ja.html"
+      }
+    ],
+    "gm": [
+      "adventure/index.html",
+      "adventure/index-es.html",
+      "adventure/index-ja.html"
+    ],
+    "playerCards": [
+      "adventure/players.html",
+      "adventure/players-es.html",
+      "adventure/players-ja.html"
+    ],
+    "characters": [
+      {
+        "id": "mara-vale",
+        "name": "Mara Vale",
+        "kind": "pc",
+        "portrait": "adventure/portraits/mara-vale.webp",
+        "token": "adventure/tokens/mara-vale.png"
+      },
+      {
+        "id": "orin-reed",
+        "name": "Orin Reed",
+        "kind": "pc",
+        "portrait": "adventure/portraits/orin-reed.webp",
+        "token": "adventure/tokens/orin-reed.png"
+      },
+      {
+        "id": "sella-morn",
+        "name": "Sella Morn",
+        "kind": "npc",
+        "portrait": "adventure/portraits/sella-morn.webp",
+        "token": "adventure/tokens/sella-morn.png"
+      },
+      {
+        "id": "niko-fen",
+        "name": "Niko Fen",
+        "kind": "npc",
+        "portrait": "adventure/portraits/niko-fen.webp",
+        "token": "adventure/tokens/niko-fen.png"
+      }
+    ]
+  },
+  "handouts": [
+    {
+      "jpg": "handouts/1920x1080/handout_02_misty_ferry_pier.jpg",
+      "png": "handouts/1920x1080/handout_02_misty_ferry_pier.png"
+    }
+  ],
+  "tokens": [
+    "adventure/tokens/ferryman.png",
+    "adventure/tokens/inn-warden.png",
+    "adventure/tokens/mara-vale.png",
+    "adventure/tokens/niko-fen.png",
+    "adventure/tokens/orin-reed.png",
+    "adventure/tokens/sella-morn.png"
+  ],
+  "audio": [
+    "audio/coin-purse.wav",
+    "audio/hearth.wav",
+    "audio/oak-door.wav",
+    "audio/rain.wav",
+    "audio/wooden-dice.wav"
+  ]
+}

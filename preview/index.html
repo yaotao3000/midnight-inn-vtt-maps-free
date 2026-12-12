@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Midnight Inn | Small Hours</title>
+<link rel="stylesheet" href="preview.css">
+<main>
+  <header>
+    <div>
+      <p class="brand">Small Hours · Tabletop battle maps</p>
+      <h1>The Midnight Inn</h1>
+      <p class="subtitle">A lamplit stop on a cold road.</p>
+    </div>
+    <p class="label">20 × 14 squares · 5 ft per square</p>
+  </header>
+  <div class="layout">
+    <div class="board">
+      <img id="map" src="../maps/sh_midnight_inn_hall_grid.png" width="2000" height="1400" alt="Top-down battle map">
+      <svg viewBox="0 0 2000 1400" aria-hidden="true">
+        <g id="doors"></g>
+        <g id="token"><circle r="29" fill="#b8c7bc" stroke="#18232b" stroke-width="6"/><circle r="17" fill="#234c4a" stroke="#eff3dc" stroke-width="3"/><path d="M0 -9l8 13h-16z" fill="#f0e7cd"/></g>
+      </svg>
+    </div>
+    <aside aria-label="Map controls">
+      <p class="label">Try the scene</p>
+      <label for="scene">Map</label><select id="scene"></select>
+      <p id="description"></p>
+      <div class="options">
+        <button id="grid" aria-pressed="true">Show grid</button>
+        <div id="door-controls"></div>
+        <button id="reset">Reset scene</button>
+      </div>
+      <div class="movement" aria-label="Move one square">
+        <button data-key="ArrowUp" aria-label="Move north">↑</button>
+        <button data-key="ArrowLeft" aria-label="Move west">←</button>
+        <button data-key="ArrowDown" aria-label="Move south">↓</button>
+        <button data-key="ArrowRight" aria-label="Move east">→</button>
+      </div>
+      <p id="status" role="status">You are outside the front door.</p>
+    </aside>
+  </div>
+  <section class="map-shelf"><h2>Map gallery</h2><div><button type="button" data-map="inn_hall"><img loading="lazy" src="thumbs/inn_hall.jpg" alt=""><span>The Midnight Inn</span></button><button type="button" data-map="covered_porch"><img loading="lazy" src="thumbs/covered_porch.jpg" alt=""><span>Covered Porch</span></button></div></section><footer>Arrow keys or the direction buttons move the token. Furniture is decorative. <a href="https://small-hours-assets.vercel.app/midnight-inn">Pack details</a> · <a href="https://yaotao3000.itch.io/midnight-inn">Full pack on itch.io</a></footer>
+</main>
+<script src="scene.js"></script>
+<script src="preview.js"></script>
+</html>
